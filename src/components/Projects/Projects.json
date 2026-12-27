@@ -1,4 +1,26 @@
 [
+  {
+    "title": "Raspberry Pi 4WD Mecanum Robot",
+    "bullets": [
+      "Built an affordable four-wheel mecanum robot with independently controlled wheels for omnidirectional movement, strafe, and rotation.",
+      "Developed a Raspberry Pi control stack with a Flask browser interface, Unix socket API, C++ GPIO/IMU controller, and motion watchdog.",
+      "Implemented field-centric joystick control using I2C MPU-6050 heading estimates so movement stays aligned with the operator's fixed reference frame.",
+      "Designed and assembled the chassis and electronics layout, including a removable magnet-secured lid and interchangeable battery placement."
+    ],
+    "link": "https://michaelleong.me/4wd-mecanum/",
+    "linkLabel": "writeup",
+    "links": {
+      "github": "https://github.com/leongmichael/4wd-mecanum"
+    },
+    "category": "Robotics",
+    "description": "An affordable, field-aware Raspberry Pi robot with a browser controller and a split Python/C++ hardware stack.",
+    "images": [
+      "4wd-mecanum/robot.png",
+      "4wd-mecanum/birdseye-real.jpg",
+      "4wd-mecanum/birdseye-cad.png",
+      "4wd-mecanum/transparent-lid-cad.png"
+    ]
+  },
        {
     "title": "Electric Vehicle Charging Infrastructure Planning Tool (EV-CIPT)",
     "bullets": [
@@ -10,6 +32,9 @@
 
         ],    
         "link": "https://github.com/rongxinyin/ev-infrastructure-tool",
+        "linkLabel": "github",
+        "category": "Full-stack / Energy",
+        "description": "A workplace EV charging planning and simulation tool for sizing infrastructure from commute and site constraints.",
         "images": [
           "evit/building.png",
           "evit/employee.png",
@@ -25,6 +50,8 @@
       "Architected a tri-device distributed system (Laptop, Raspberry Pi, FPGA) using TCP/IP and high-speed UART (460,800 baud) protocols to stream and analyze live audio data",
       "Developed a multithreaded Python bridge on a Raspberry Pi utilizing non-blocking queue operations and four daemon threads to synchronize bidirectional data streams and eliminate latency"
     ],
+    "category": "Digital hardware",
+    "description": "A distributed FPGA and software system for real-time streaming FFT audio analysis.",
         "images": ["spectrum-analyzer/diagram.png", "spectrum-analyzer/graph.png"
       
     ]
@@ -36,6 +63,8 @@
       "Designed a 4-layer PCB with power/ground planes and top/bottom signal layers",
       "Parts: Bourns 3296 5k Ω trimmer potentiometers (tuning notch frequency), LM324 op-amp, TC7660 charge pump (dual power rail operation), 9V battery, LED (indicator), passive components (resistors, capacitors)"
       ],
+      "category": "Hardware",
+      "description": "A 4-layer active analog PCB for suppressing a guitar G-string frequency.",
         "images": ["notch-filter-pcb/pcb-model.png", "notch-filter-pcb/pcb-real.jpg", "notch-filter-pcb/gain-vs-freq.png"
       
     ]
@@ -47,6 +76,8 @@
       "Pressure Sensor: Chromium and Gold Pressure Sensors on a Silicon wafer getting wet etched in a beaker of Potassium Hydroxide",
       "Art Wafer: Patterned 560 nm silicon dioxide on 5-inch Si wafers through AZ 1518 photolithography, mask-aligned exposure, and buffered oxide etch"
     ],
+    "category": "Nanofabrication",
+    "description": "Neural probes, pressure sensors, and patterned silicon wafer projects.",
     "images": [
       "fab-projects/neuralprobe.jpeg",
       "fab-projects/pressuresensor.jpeg",
@@ -61,6 +92,9 @@
       "Received 1000+ downloads on Chrome Web Store"
     ],
     "link": "https://chromewebstore.google.com/detail/canvas-final-grade-calcul/dmbbpohkjofcbbibpfjmhobfebgckihm",
+    "linkLabel": "chrome web store",
+    "category": "Web extension",
+    "description": "A Canvas grade calculator used to determine the final exam score needed for a target grade.",
     "images": [
       "canvas-final-grade-calculator/1.png",
       "canvas-final-grade-calculator/2.png",

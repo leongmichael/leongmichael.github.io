@@ -43,6 +43,7 @@ const countSx = {
 const ImageGallery = ({ images = [], title = '', variant = 'tile' }) => {
   const [modalOpen, setModalOpen] = useState(false);
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
+  const isFluid = variant === 'fluid';
   const size = SIZES[variant] || SIZES.tile;
 
   const existingImages = images.map(toPublicPath);
@@ -65,16 +66,17 @@ const ImageGallery = ({ images = [], title = '', variant = 'tile' }) => {
       <Box
         sx={{
           flexShrink: 0,
-          width: { xs: '100%', sm: 'auto' },
+          width: { xs: '100%', sm: isFluid ? '100%' : 'auto' },
           display: 'flex',
           justifyContent: { xs: 'center', sm: 'flex-start' },
         }}
       >
         <Box
           sx={{
-            width: { xs: '100%', sm: size.width },
-            maxWidth: size.width,
-            height: { xs: size.height * 0.95, sm: size.height },
+            width: isFluid ? '100%' : { xs: '100%', sm: size.width },
+            maxWidth: isFluid ? 'none' : size.width,
+            height: isFluid ? 'auto' : { xs: size.height * 0.95, sm: size.height },
+            ...(isFluid && { aspectRatio: '16 / 9' }),
             borderRadius: 2,
             overflow: 'hidden',
             cursor: 'pointer',
